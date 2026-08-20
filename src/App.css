@@ -34,7 +34,7 @@ body {
   transition: transform 0.2s;
 }
 
-.user-card:hover {
+.user-card:hover {cd..
   transform: translateY(-5px);
 }
 
